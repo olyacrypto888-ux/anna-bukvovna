@@ -2955,7 +2955,7 @@ body.hastabs .tabs { display: flex; }
      показываем, ошибки тихие. Вне Telegram (нет initData) не делает ничего.
      ===================================================================== */
   var DIARY = (function () {
-    var API = "https://35-225-33-86.sslip.io/api/event", QKEY = "ks_diary_q", SUBJ = "rus";
+    var API = "https://35-232-24-30.sslip.io/api/event", QKEY = "ks_diary_q", SUBJ = "rus";
     var MAX_AGE = 14 * 24 * 3600 * 1000, seen = {}, last = { k: "", t: 0 };
     function initData() { try { return window.Telegram.WebApp.initData || ""; } catch (e) { return ""; } }
     function qGet() { try { var q = JSON.parse(localStorage.getItem(QKEY) || "[]"); return Array.isArray(q) ? q : []; } catch (e) { return []; } }
